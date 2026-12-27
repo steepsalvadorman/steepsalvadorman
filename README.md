@@ -5,7 +5,7 @@
 
 **English** · [Español](./README.es.md)
 
-I build backend services and test automation for operations where a wrong number has consequences: mine sites, laboratories and industrial weighing. I currently work at **HR Ingenieros Asociados**, a mining consultancy in Lima, where I automate testing and lead the development team's planning and architecture.
+I build backend services and test automation, with a background in operations where a wrong number has consequences: mine sites, laboratories and industrial weighing. I currently work in digital strategy at **Mitsui Automotriz**. Previously, at **HR Ingenieros Asociados**, a mining consultancy in Lima, I automated testing and led the development team's planning and architecture.
 
 [Portfolio](https://www.steepsalvador.dev/) · [LinkedIn](https://www.linkedin.com/in/steepsalvador/) · [Email](mailto:stevesalvadorman@gmail.com)
 
@@ -60,7 +60,8 @@ Also on GitHub: [my portfolio site](https://github.com/steepsalvadorman/miportaf
 
 | Company | Work | Period |
 | :-- | :-- | :-- |
-| **HR Ingenieros Asociados**<br>Mining consultancy | Test automation with Playwright, Java and TypeScript. Team planning, architecture and QA in CI/CD. | Jun&nbsp;2026 – present |
+| **Mitsui Automotriz**<br>Automotive | Digital strategy. | Present |
+| **HR Ingenieros Asociados**<br>Mining consultancy | Test automation with Playwright, Java and TypeScript. Team planning, architecture and QA in CI/CD. | 2026 |
 | **Marcobre**<br>Mining | Management system automation with Power Platform and SAP. Laboratory instruments integrated with LIMS. | Sep&nbsp;2025 – Mar&nbsp;2026 |
 | **Compañía Minera Condestable**<br>Mining | Mine operations modules in PowerBuilder. Integration with ore scales and the laboratory. | Jan&nbsp;2025 – Jun&nbsp;2025 |
 | **R&B**<br>Software | Android app with Kotlin and Jetpack Compose, using REST APIs and Firebase. | Mar&nbsp;2024 – Sep&nbsp;2024 |

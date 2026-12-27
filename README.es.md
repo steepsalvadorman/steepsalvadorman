@@ -5,7 +5,7 @@
 
 [English](./README.md) · **Español**
 
-Desarrollo servicios backend y pruebas automatizadas para operaciones donde un número equivocado tiene consecuencias: minas, laboratorios y pesaje industrial. Actualmente trabajo en **HR Ingenieros Asociados**, consultora minera en Lima, donde automatizo pruebas y lidero la planificación y la arquitectura del equipo de desarrollo.
+Desarrollo servicios backend y pruebas automatizadas, con experiencia en operaciones donde un número equivocado tiene consecuencias: minas, laboratorios y pesaje industrial. Actualmente trabajo en el área de estrategia digital de **Mitsui Automotriz**. Antes, en **HR Ingenieros Asociados**, consultora minera en Lima, automaticé pruebas y lideré la planificación y la arquitectura del equipo de desarrollo.
 
 [Portafolio](https://www.steepsalvador.dev/) · [LinkedIn](https://www.linkedin.com/in/steepsalvador/) · [Correo](mailto:stevesalvadorman@gmail.com)
 
@@ -60,7 +60,8 @@ También en GitHub: [mi portafolio](https://github.com/steepsalvadorman/miportaf
 
 | Empresa | Trabajo | Periodo |
 | :-- | :-- | :-- |
-| **HR Ingenieros Asociados**<br>Consultoría minera | Pruebas automatizadas con Playwright, Java y TypeScript. Planificación del equipo, arquitectura y QA en CI/CD. | jun.&nbsp;2026 – actualidad |
+| **Mitsui Automotriz**<br>Automotriz | Estrategia digital. | Actualidad |
+| **HR Ingenieros Asociados**<br>Consultoría minera | Pruebas automatizadas con Playwright, Java y TypeScript. Planificación del equipo, arquitectura y QA en CI/CD. | 2026 |
 | **Marcobre**<br>Minería | Automatización del sistema de gestión con Power Platform y SAP. Instrumentos de laboratorio integrados al LIMS. | sep.&nbsp;2025 – mar.&nbsp;2026 |
 | **Compañía Minera Condestable**<br>Minería | Módulos de operación minera en PowerBuilder. Integración con balanzas de mineral y laboratorio. | ene.&nbsp;2025 – jun.&nbsp;2025 |
 | **R&B**<br>Software | App Android con Kotlin y Jetpack Compose, con APIs REST y Firebase. | mar.&nbsp;2024 – sep.&nbsp;2024 |
