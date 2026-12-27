@@ -5,7 +5,7 @@
 
 **English** · [Español](./README.es.md)
 
-I build backend services and test automation, with a background in operations where a wrong number has consequences: mine sites, laboratories and industrial weighing. I currently work in digital strategy at **Mitsui Automotriz**. Previously, at **HR Ingenieros Asociados**, a mining consultancy in Lima, I automated testing and led the development team's planning and architecture.
+I build backend services and test automation, with a background in operations where a wrong number has consequences: mine sites, laboratories and industrial weighing. I currently work as an Interface Developer Analyst in the digital strategy area of **Mitsui Automotriz** in Lima, integrating SAP with the company's systems. Previously, at **HR Ingenieros Asociados**, a mining consultancy, I automated testing and led the development team's planning and architecture.
 
 [Portfolio](https://www.steepsalvador.dev/) · [LinkedIn](https://www.linkedin.com/in/steepsalvador/) · [Email](mailto:stevesalvadorman@gmail.com)
 
@@ -60,12 +60,12 @@ Also on GitHub: [my portfolio site](https://github.com/steepsalvadorman/miportaf
 
 | Company | Work | Period |
 | :-- | :-- | :-- |
-| **Mitsui Automotriz**<br>Automotive | Digital strategy. | Present |
-| **HR Ingenieros Asociados**<br>Mining consultancy | Test automation with Playwright, Java and TypeScript. Team planning, architecture and QA in CI/CD. | 2026 |
+| **Mitsui Automotriz**<br>Automotive | Interface Developer Analyst. SAP R/3 and S/4HANA interfaces with company systems, working with SAP BTP, SAP CPI, Salesforce, Azure and AWS. | Dec&nbsp;2026 – present |
+| **HR Ingenieros Asociados**<br>Mining consultancy | Development of SIGA, the firm's ERP for managing mining projects. End-to-end test framework with Playwright, Java and TypeScript in CI/CD. Team planning and architecture. | Jun&nbsp;2026 – Dec&nbsp;2026 |
 | **Marcobre**<br>Mining | Management system automation with Power Platform and SAP. Laboratory instruments integrated with LIMS. | Sep&nbsp;2025 – Mar&nbsp;2026 |
 | **Compañía Minera Condestable**<br>Mining | Mine operations modules in PowerBuilder. Integration with ore scales and the laboratory. | Jan&nbsp;2025 – Jun&nbsp;2025 |
 | **R&B**<br>Software | Android app with Kotlin and Jetpack Compose, using REST APIs and Firebase. | Mar&nbsp;2024 – Sep&nbsp;2024 |
-| **NTT DATA**<br>Banking | Functional and performance testing of a system for BCP, one of Peru's largest banks. | Sep&nbsp;2019 – Feb&nbsp;2020 |
+| **NTT DATA**<br>Banking | Java microservices with Spring Boot for BCP, one of Peru's largest banks, plus functional and performance testing. | Sep&nbsp;2019 – Feb&nbsp;2020 |
 
 ## Stack
 
@@ -75,7 +75,8 @@ Also on GitHub: [my portfolio site](https://github.com/steepsalvadorman/miportaf
 | **Testing** | Playwright, Cypress |
 | **Frontend** | TypeScript, Angular, React, Astro |
 | **Data** | PostgreSQL, MySQL, Oracle, MongoDB |
-| **Delivery** | Docker, Kubernetes, Azure, CI/CD |
+| **Integration** | SAP R/3, S/4HANA, BTP and CPI, Salesforce |
+| **Delivery** | Docker, Kubernetes, Azure, AWS, CI/CD |
 | **Industrial** | SampleManager LIMS, RS-232 and TCP scales, Power Platform |
 
 ## Background
