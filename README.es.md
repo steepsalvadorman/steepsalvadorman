@@ -5,7 +5,7 @@
 
 [English](./README.md) · **Español**
 
-Desarrollo servicios backend y pruebas automatizadas, con experiencia en operaciones donde un número equivocado tiene consecuencias: minas, laboratorios y pesaje industrial. Actualmente trabajo en el área de estrategia digital de **Mitsui Automotriz**. Antes, en **HR Ingenieros Asociados**, consultora minera en Lima, automaticé pruebas y lideré la planificación y la arquitectura del equipo de desarrollo.
+Desarrollo servicios backend y pruebas automatizadas, con experiencia en operaciones donde un número equivocado tiene consecuencias: minas, laboratorios y pesaje industrial. Actualmente trabajo como Interface Developer Analyst en el área de estrategia digital de **Mitsui Automotriz**, en Lima, donde integro SAP con los sistemas de la empresa. Antes, en **HR Ingenieros Asociados**, consultora minera, automaticé pruebas y lideré la planificación y la arquitectura del equipo de desarrollo.
 
 [Portafolio](https://www.steepsalvador.dev/) · [LinkedIn](https://www.linkedin.com/in/steepsalvador/) · [Correo](mailto:stevesalvadorman@gmail.com)
 
@@ -60,12 +60,12 @@ También en GitHub: [mi portafolio](https://github.com/steepsalvadorman/miportaf
 
 | Empresa | Trabajo | Periodo |
 | :-- | :-- | :-- |
-| **Mitsui Automotriz**<br>Automotriz | Estrategia digital. | Actualidad |
-| **HR Ingenieros Asociados**<br>Consultoría minera | Pruebas automatizadas con Playwright, Java y TypeScript. Planificación del equipo, arquitectura y QA en CI/CD. | 2026 |
+| **Mitsui Automotriz**<br>Automotriz | Interface Developer Analyst. Interfaces de SAP R/3 y S/4HANA con los sistemas de la empresa, con SAP BTP, SAP CPI, Salesforce, Azure y AWS. | dic.&nbsp;2026 – actualidad |
+| **HR Ingenieros Asociados**<br>Consultoría minera | Desarrollo de SIGA, el ERP con el que la consultora gestiona sus proyectos mineros. Framework de pruebas E2E con Playwright, Java y TypeScript en CI/CD. Planificación y arquitectura del equipo. | jun.&nbsp;2026 – dic.&nbsp;2026 |
 | **Marcobre**<br>Minería | Automatización del sistema de gestión con Power Platform y SAP. Instrumentos de laboratorio integrados al LIMS. | sep.&nbsp;2025 – mar.&nbsp;2026 |
 | **Compañía Minera Condestable**<br>Minería | Módulos de operación minera en PowerBuilder. Integración con balanzas de mineral y laboratorio. | ene.&nbsp;2025 – jun.&nbsp;2025 |
 | **R&B**<br>Software | App Android con Kotlin y Jetpack Compose, con APIs REST y Firebase. | mar.&nbsp;2024 – sep.&nbsp;2024 |
-| **NTT DATA**<br>Banca | Pruebas funcionales y de rendimiento de un sistema para el BCP. | sep.&nbsp;2019 – feb.&nbsp;2020 |
+| **NTT DATA**<br>Banca | Microservicios en Java con Spring Boot para el BCP, además de pruebas funcionales y de rendimiento. | sep.&nbsp;2019 – feb.&nbsp;2020 |
 
 ## Tecnologías
 
@@ -75,7 +75,8 @@ También en GitHub: [mi portafolio](https://github.com/steepsalvadorman/miportaf
 | **Pruebas** | Playwright, Cypress |
 | **Frontend** | TypeScript, Angular, React, Astro |
 | **Datos** | PostgreSQL, MySQL, Oracle, MongoDB |
-| **Entrega** | Docker, Kubernetes, Azure, CI/CD |
+| **Integración** | SAP R/3, S/4HANA, BTP y CPI, Salesforce |
+| **Entrega** | Docker, Kubernetes, Azure, AWS, CI/CD |
 | **Industria** | SampleManager LIMS, balanzas RS-232 y TCP, Power Platform |
 
 ## Formación e intereses
