@@ -85,4 +85,4 @@ Ingeniería de Sistemas, **Universidad de Lima**. Hablo español e inglés avanz
 
 Fuera del trabajo estudio el kernel de Linux, programación de sistemas en Rust y deep learning, con un interés a largo plazo en la biología computacional.
 
-Abierto a puestos de backend, plataformas y software industrial. Puedes escribirme por [correo](mailto:stevesalvadorman@gmail.com) o [LinkedIn](https://www.linkedin.com/in/steepsalvador/).
+Puedes escribirme por [correo](mailto:stevesalvadorman@gmail.com) o [LinkedIn](https://www.linkedin.com/in/steepsalvador/).

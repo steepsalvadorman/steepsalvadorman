@@ -85,4 +85,4 @@ Systems Engineering, **Universidad de Lima**. I speak Spanish and advanced Engli
 
 Outside work I study Linux kernel internals, systems programming in Rust, and deep learning, with a long-term interest in computational biology.
 
-Open to backend, platform and industrial software roles. The best way to reach me is [email](mailto:stevesalvadorman@gmail.com) or [LinkedIn](https://www.linkedin.com/in/steepsalvador/).
+The best way to reach me is [email](mailto:stevesalvadorman@gmail.com) or [LinkedIn](https://www.linkedin.com/in/steepsalvador/).
